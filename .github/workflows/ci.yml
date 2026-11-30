@@ -22,4 +22,4 @@ jobs:
                 java-version: '21'
             
             - name: compilar e testar com maven
-              run: echo "teste ignorado"
+              run: mvn test
