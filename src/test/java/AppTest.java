@@ -10,4 +10,19 @@ public class AppTest {
         assertEquals(5, App.soma(2,3));
     }
 
+    @Test
+    void deveSomarNumeroPositivoNegativo(){
+        assertEquals(2, App.soma(5, -3));
+    }
+
+    @Test 
+    void deveSomarDoisNumerosNegativos() {
+        assertEquals(-5, App.soma(-2, -3));
+    }
+
+    @Test 
+    void deveSomarComZero(){
+        assertEquals(5, App.soma(5,0));
+    
+    }
 }
